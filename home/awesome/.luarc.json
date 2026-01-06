@@ -1,0 +1,15 @@
+{
+  "diagnostics.globals": [
+    "awesome",
+    "client",
+    "root",
+    "screen",
+    "tag",
+    "mouse"
+  ],
+  "workspace.library": [
+    // Run to generate path: `echo "$(dirname $(dirname $(realpath $(which awesome))))/share/awesome"`
+    "/nix/store/vh814pp6kxah7lhwhz8had0izdzwia3q-awesome-4.3/share/awesome",
+    "/nix/store/vh814pp6kxah7lhwhz8had0izdzwia3q-awesome-4.3/share/awesome/lain"
+  ]
+}
